@@ -2,7 +2,7 @@
 
 **Web designer et développeur.** Je conçois des sites immersifs, en HTML, CSS et JavaScript, sans framework : le défilement raconte une histoire, la 3D sert le propos.
 
-Chaque projet ci-dessous a sa vidéo de présentation à télécharger. Un clic sur l'aperçu ouvre le projet.
+Chaque projet ci-dessous a sa vidéo de présentation à télécharger. Quand le code est publié, un clic sur l'aperçu ouvre le projet.
 
 ## Yozakura
 
@@ -19,6 +19,14 @@ Démonstration pour un service de livraison de nuit : la côte de Sainte-Maxime 
 <a href="https://github.com/Lilduck6/vip-night-littoral-demo"><img src="https://raw.githubusercontent.com/Lilduck6/vip-night-littoral-demo/main/media/apercu.gif" width="320" alt="Aperçu animé du Littoral : Saint-Raphaël de nuit en 3D avec sa grande roue, puis la côte au coucher du soleil"></a>
 
 [Télécharger la vidéo du Littoral](https://github.com/Lilduck6/vip-night-littoral-demo/raw/main/media/visite.mp4) (21 s, 2 Mo) · [Code et détails](https://github.com/Lilduck6/vip-night-littoral-demo)
+
+## Fenix Energy, concept non officiel
+
+Proposition de refonte réalisée pour démarcher la start-up Fenix Energy, qui n'en est pas commanditaire : le cycle du fer, de la poudre au phénix, raconté par une scène de grains en 3D. *Three.js. Le code n'est pas publié.*
+
+<img src="media/fenix-apercu.gif" width="640" alt="Aperçu animé du concept Fenix Energy : un nuage de grains s'embrase, un anneau de quatre couleurs se referme, puis un phénix de lumière apparaît">
+
+[Télécharger la vidéo du concept Fenix Energy](https://github.com/Lilduck6/Lilduck6/raw/main/media/fenix.mp4) (54 s, avec musique, 7 Mo). Le nom, la marque et les chiffres cités appartiennent à Fenix Energy.
 
 ## Arréa House
 
