@@ -1,4 +1,14 @@
-<h1><img src="design/banniere.jpg" width="100%" alt="Alexandre Ducret, web designer et développeur de sites immersifs. Mosaïque des cinq projets : un cerisier en 3D sous la lune, Saint-Raphaël de nuit avec sa grande roue, un phénix de lumière, un cristal violet et une terrasse au coucher du soleil."></h1>
+<h1><img src="design/entete.jpg" width="100%" alt="Alexandre Ducret, web designer et développeur de sites immersifs"></h1>
+
+<h2><img src="design/titre-glasstyl.png" width="100%" alt="GLASSTYL"></h2>
+
+https://github.com/user-attachments/assets/50401c92-e463-4a11-a0fe-529b9eb8f4ce
+
+Concept non officiel : une refonte immersive pour GLASSTYL, miroiterie d'art à Saint-Raphaël. Du verre en 3D qui se transforme au fil du défilement, autour des réalisations de l'atelier. *Three.js. Le code n'est pas publié.*
+
+24 secondes, avec musique. Le nom, les photos et les textes appartiennent à GLASSTYL.
+
+<img src="design/mosaique.jpg" width="100%" alt="Les autres projets : un cerisier en 3D sous la lune, Saint-Raphaël de nuit avec sa grande roue, un phénix de lumière, un cristal violet et une terrasse au coucher du soleil">
 
 Des sites écrits à la main en HTML, CSS et JavaScript, sans framework : le défilement raconte une histoire, la 3D sert le propos.
 
@@ -22,7 +32,7 @@ https://github.com/user-attachments/assets/6881cc50-3b0d-4101-b9c0-531c15428621
 
 Concept non officiel : une proposition de refonte réalisée pour démarcher la start-up Fenix Energy, qui n'en est pas commanditaire. Le cycle du fer, de la poudre au phénix, raconté par une scène de grains en 3D. *Three.js. Le code n'est pas publié.*
 
-https://github.com/user-attachments/assets/55faeb9b-e9b3-41c0-b03a-43000839eb1c
+https://github.com/user-attachments/assets/41898420-1f41-4902-ae30-6c99d86abe4f
 
 54 secondes, avec musique. Le nom, la marque et les chiffres cités appartiennent à Fenix Energy.
 
@@ -30,7 +40,7 @@ https://github.com/user-attachments/assets/55faeb9b-e9b3-41c0-b03a-43000839eb1c
 
 Portfolio de motion design : un cristal en 3D qui se transforme à chaque chapitre, entre des mots géants. *Three.js.*
 
-https://github.com/user-attachments/assets/8ce62f87-38a2-4da3-ae84-04089f63d5ae
+https://github.com/user-attachments/assets/0da8a3ad-e47c-42a3-8619-741c0e1ce25f
 
 15 secondes, sans son. [Voir le code](https://github.com/Lilduck6/motion).
 
